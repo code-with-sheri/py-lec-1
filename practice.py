@@ -1,4 +1,4 @@
-name = input("wuts ur name? ")
-name = name.strip()
+name = input("wuts ur name? ".title())
 
-print(f"hello {name}")
+print(f"hello {name}" .strip().title())
+

@@ -1,6 +1,7 @@
-x = int(input("wuts x? "))
-y = int(input("wuts y? "))
+x = float(input("enter first number: "))
+y =  float(input("enter second number: "))
 
-z = int(x) + int(y)
+z = (x / y)
 
-print(f"☆ﾟ.*･｡ﾟ the result is {z} ﾟ｡･*.ﾟ☆")
+print(f"{z:.4f}")
+
